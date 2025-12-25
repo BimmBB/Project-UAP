@@ -1,0 +1,25 @@
+{
+  "best_threshold": 0.35000000000000003,
+  "val_cm": [
+    [
+      8190,
+      1316
+    ],
+    [
+      831,
+      2734
+    ]
+  ],
+  "test_cm": [
+    [
+      8202,
+      1304
+    ],
+    [
+      824,
+      2741
+    ]
+  ],
+  "val_report_text": "              precision    recall  f1-score   support\n\n           0     0.9079    0.8616    0.8841      9506\n           1     0.6751    0.7669    0.7181      3565\n\n    accuracy                         0.8357     13071\n   macro avg     0.7915    0.8142    0.8011     13071\nweighted avg     0.8444    0.8357    0.8388     13071\n",
+  "test_report_text": "              precision    recall  f1-score   support\n\n           0     0.9087    0.8628    0.8852      9506\n           1     0.6776    0.7689    0.7204      3565\n\n    accuracy                         0.8372     13071\n   macro avg     0.7932    0.8158    0.8028     13071\nweighted avg     0.8457    0.8372    0.8402     13071\n"
+}
